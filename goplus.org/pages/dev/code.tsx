@@ -1,9 +1,9 @@
 import React, { HTMLAttributes } from 'react'
 
-import Layout from 'components/Layout'
-import Centered from 'components/Centered'
-import CodeBlock, { CodeSegmentInfo } from 'components/Code/Block'
-import CodeEditor from 'components/Code/Editor'
+import Layout from '@/components/Layout'
+import Centered from '@/components/Centered'
+import CodeBlock, { CodeSegmentInfo } from '@/components/Code/Block'
+import CodeEditor from '@/components/Code/Editor'
 
 const helloWorldCode = `package main
 

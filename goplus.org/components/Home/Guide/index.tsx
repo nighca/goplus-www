@@ -1,6 +1,6 @@
 import React from 'react'
 
-import LinkButton from 'components/UI/LinkButton'
+import LinkButton from '@/components/UI/LinkButton'
 
 import styles from './style.module.scss'
 

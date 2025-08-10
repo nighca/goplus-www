@@ -1,5 +1,5 @@
 import { ReactNode } from 'react'
-import { getOrigin } from 'utils'
+import { getOrigin } from '@/utils'
 
 export interface NavItemInfo {
   children: ReactNode

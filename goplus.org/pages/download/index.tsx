@@ -1,9 +1,9 @@
-import { useState } from "react"
-import { NextApiRequest, NextApiResponse } from "next"
-import styles from "./style.module.scss"
-import Layout from "components/Layout"
-import ArrowDown from "components/Icon/DownArrow"
-import ArrowUp from "components/Icon/UpArrow"
+import { useState } from 'react'
+import { NextApiRequest, NextApiResponse } from 'next'
+import styles from './style.module.scss'
+import Layout from '@/components/Layout'
+import ArrowDown from '@/components/Icon/DownArrow'
+import ArrowUp from '@/components/Icon/UpArrow'
 
 interface Author {
   login: string;

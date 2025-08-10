@@ -7,9 +7,9 @@ import React, { useCallback, useState, ReactNode, useRef, useEffect, ButtonHTMLA
 import { Prism as SyntaxHighlighter } from 'react-syntax-highlighter'
 import copyTextToClipboard from 'copy-text-to-clipboard'
 
-import { useTimer } from 'hooks'
-import { share } from 'apis/play'
-import IconLoading from 'components/UI/IconLoading'
+import { useTimer } from '@/hooks'
+import { share } from '@/apis/play'
+import IconLoading from '@/components/UI/IconLoading'
 import { useCodeRun, RunResult } from '../Run'
 import syntaxHighlightStyle from './syntax-highlight-style'
 

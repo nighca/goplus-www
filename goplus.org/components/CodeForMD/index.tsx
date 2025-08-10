@@ -1,6 +1,6 @@
 import React, { ReactNode, isValidElement, Children } from 'react'
 
-import CodeBlock from 'components/Code/Block'
+import CodeBlock from '@/components/Code/Block'
 
 export interface Props {
   inline?: boolean

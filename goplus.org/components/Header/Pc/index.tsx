@@ -2,7 +2,7 @@
 
 import React from 'react'
 
-import { useUrl } from 'hooks/url'
+import { useUrl } from '@/hooks/url'
 import { NavItemInfo, navItems } from '../common'
 import GitHubIcon from '../GitHubIcon'
 import Logo from '../../Icon/Logo'

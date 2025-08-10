@@ -1,5 +1,5 @@
 import React from 'react'
-import CodeBlock, { CodeSegmentInfo as Segment } from 'components/Code/Block'
+import CodeBlock, { CodeSegmentInfo as Segment } from '@/components/Code/Block'
 import { defineWidget, getAttr, getBoolAttr, isElementNode, isTextNode } from '../widget'
 
 /**

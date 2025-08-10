@@ -1,5 +1,5 @@
 import React, { ReactNode } from 'react'
-import { cns } from 'utils'
+import { cns } from '@/utils'
 import IconLoading from '../IconLoading'
 
 import styles from './style.module.scss'

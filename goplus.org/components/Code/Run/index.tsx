@@ -5,9 +5,9 @@
 
 import React, { PropsWithChildren, ReactNode, useCallback, useEffect, useRef, useState } from 'react'
 
-import { compile, CompileResult } from 'apis/play'
-import { cns } from 'utils'
-import IconLoading from 'components/UI/IconLoading'
+import { compile, CompileResult } from '@/apis/play'
+import { cns } from '@/utils'
+import IconLoading from '@/components/UI/IconLoading'
 
 import styles from './style.module.scss'
 

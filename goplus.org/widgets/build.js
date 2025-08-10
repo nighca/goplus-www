@@ -107,6 +107,7 @@ async function main(isDev = false) {
       return !isErrorLoader
     }).map(r => {
       if (r.test && r.test.toString() === '/(?<!\\.module)\\.(scss|sass)$/') {
+        console.debug('rule', r)
         return { ...r, issuer: undefined }
       }
       return r
@@ -139,10 +140,11 @@ async function main(isDev = false) {
     webpackConfig.devtool = false
   }
 
-  const result = await runCompiler(webpackConfig, { runWebpackSpan })
+  const [result] = await runCompiler(webpackConfig, { runWebpackSpan })
   if (result.errors && result.errors.length > 0) {
     result.errors.forEach(err => {
       console.error("Error:")
+      console.debug('err', err)
       console.error("moduleName:", err.moduleName)
       console.error("moduleIdentifier:", err.moduleIdentifier)
       console.error("message:", err.message)

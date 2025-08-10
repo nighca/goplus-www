@@ -1,10 +1,10 @@
 import React, { useState } from 'react'
 
-import Logo from 'components/Icon/Logo'
-import CodeEditor from 'components/Code/Editor'
-import Select, { Option } from 'components/UI/Select'
-import LinkButton from 'components/UI/LinkButton'
-import { getOrigin } from 'utils'
+import Logo from '@/components/Icon/Logo'
+import CodeEditor from '@/components/Code/Editor'
+import Select, { Option } from '@/components/UI/Select'
+import LinkButton from '@/components/UI/LinkButton'
+import { getOrigin } from '@/utils'
 
 import examples from './examples'
 import styles from './style.module.scss'

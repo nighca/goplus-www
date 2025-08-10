@@ -1,5 +1,5 @@
 import React, { ChangeEvent, ReactNode } from 'react'
-import { cns } from 'utils'
+import { cns } from '@/utils'
 
 import styles from './style.module.scss'
 

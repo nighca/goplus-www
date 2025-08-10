@@ -6,10 +6,10 @@
 import React, { ReactNode, useEffect, useRef, useState } from 'react'
 import Editor, { EditorProps, Monaco, loader } from '@monaco-editor/react'
 
-import { cns } from 'utils'
-import { useMobile } from 'hooks'
-import Button from 'components/UI/Button'
-import IconLoading from 'components/UI/IconLoading'
+import { cns } from '@/utils'
+import { useMobile } from '@/hooks'
+import Button from '@/components/UI/Button'
+import IconLoading from '@/components/UI/IconLoading'
 import { useCodeRun, RunResult } from '../Run'
 import styles from './style.module.scss'
 

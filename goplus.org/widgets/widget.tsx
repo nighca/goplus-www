@@ -1,6 +1,6 @@
 import React, { ReactNode } from 'react'
 import { createRoot } from 'react-dom/client'
-import EnsureReady from 'components/EnsureReady'
+import EnsureReady from '@/components/EnsureReady'
 
 import './host.scss'
 

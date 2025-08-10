@@ -2,8 +2,8 @@
 
 import React from 'react'
 
-import QiniuLogo from 'components/Icon/QiniuLogo'
-import imgDoll from 'public/qiniu_doll.png'
+import QiniuLogo from '@/components/Icon/QiniuLogo'
+import imgDoll from '@/public/qiniu_doll.png'
 
 import styles from './style.module.scss'
 
